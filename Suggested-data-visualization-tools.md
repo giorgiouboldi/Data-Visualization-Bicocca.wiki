@@ -7,3 +7,8 @@
 [Tutorial](http://docs.datawrapper.de/tutorial/)
 ###[CartoDB](https://cartodb.com/)
 [Tutorial](http://docs.cartodb.com/tutorials/)
+
+------
+
+Altri strumenti
+[http://selection.datavisualization.ch/](http://selection.datavisualization.ch/)
