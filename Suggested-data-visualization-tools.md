@@ -4,7 +4,7 @@
 ###[Tableau Public](https://public.tableau.com/s/)
 [Tutorial](https://public.tableau.com/s/resources) - Il video overview ricopre la maggior parte delle funzioni del tool
 ###[Datawrapper](https://datawrapper.de/)
-[Tutorial](http://docs.datawrapper.de/tutorial/)
+[Tutorial](http://docs.datawrapper.de/tutorial/) (per embed si deve pagare)
 ###[CartoDB](https://cartodb.com/)
 [Tutorial](http://docs.cartodb.com/tutorials/)
 
